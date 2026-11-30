@@ -1,0 +1,13 @@
+# Tus datos: nunca al repo (viven en $TABLERO_DIR, por defecto ~/.kanban-center)
+tablero.json
+**/tablero.json
+tarjetas_borrador.json
+.tablero.lock
+.tablero-*.json
+*.log
+# Entorno y compilación
+.venv/
+__pycache__/
+*.pyc
+build/
+.DS_Store

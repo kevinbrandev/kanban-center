@@ -1,0 +1,45 @@
+{
+  "actualizado": "2026-01-01T09:00-05:00",
+  "tarjetas": [
+    {
+      "id": "ejemplo-web-portafolio",
+      "proyecto": "portafolio",
+      "titulo": "Publicar la página del portafolio",
+      "columna": "por_hacer",
+      "bloqueo": null,
+      "inversion": {"monto": "15 USD/año", "en_que": "dominio"},
+      "dinero": {"monto": null, "cuando": null, "probabilidad": null, "razon": null},
+      "siguiente_paso": "Elegir plantilla y subir las 3 mejores fotos",
+      "dueno": "yo",
+      "creada": "2026-01-01T09:00-05:00",
+      "modificado": "2026-01-01T09:00-05:00"
+    },
+    {
+      "id": "ejemplo-cotizacion-cliente",
+      "proyecto": "ventas",
+      "titulo": "Cotización para un cliente nuevo",
+      "columna": "bloqueado",
+      "bloqueo": {"motivo": "Falta que el cliente confirme el alcance", "destraba": "Llamarlo el lunes", "tipo": "tercero"},
+      "inversion": null,
+      "dinero": {"monto": "500 USD", "cuando": "semanas", "probabilidad": "media", "razon": "Ya pidió precio dos veces"},
+      "siguiente_paso": "Enviar dos opciones de alcance",
+      "dueno": "yo",
+      "creada": "2026-01-01T09:00-05:00",
+      "modificado": "2026-01-01T09:00-05:00"
+    },
+    {
+      "id": "ejemplo-curso",
+      "proyecto": "aprendizaje",
+      "titulo": "Terminar el módulo 2 del curso de Python",
+      "columna": "en_curso",
+      "bloqueo": null,
+      "inversion": null,
+      "dinero": null,
+      "siguiente_paso": "Hacer los ejercicios de listas",
+      "dueno": "yo",
+      "creada": "2026-01-01T09:00-05:00",
+      "modificado": "2026-01-01T09:00-05:00"
+    }
+  ],
+  "historial": []
+}
